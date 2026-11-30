@@ -1,9 +1,14 @@
 {
-  "updated": "2026-11-28T13:05:20+00:00",
+  "updated": "2026-11-30T11:42:14+00:00",
   "feeds": {
     "UCRSbS2XhqOhnSUzWfGHUkLg": {
       "name": "Daily Dose of Greek",
       "entries": [
+        {
+          "id": "YWU3HkCbg-w",
+          "title": "Matthew 24:2",
+          "published": "2026-11-30T05:00:12+00:00"
+        },
         {
           "id": "o_N5YLgkXF4",
           "title": "Greek and Hebrew for Life Conference, June 2027, Orlando, Florida",
@@ -54,6 +59,11 @@
     "UC0fRqEfY1ZaiWiJWTj7HQng": {
       "name": "Daily Dose of Hebrew",
       "entries": [
+        {
+          "id": "OJZWS_noi6A",
+          "title": "Nehemiah 6:19",
+          "published": "2026-11-30T05:00:22+00:00"
+        },
         {
           "id": "smA3k0oPTfQ",
           "title": "Proverbs 4:12",
@@ -119,6 +129,11 @@
     "UCMldVrQ8rKkWyevvQonijoA": {
       "name": "Daily Dose of Latin",
       "entries": [
+        {
+          "id": "ktKyomPv99g",
+          "title": "Ruth 2:3 Latin Vulgate",
+          "published": "2026-11-30T05:00:04+00:00"
+        },
         {
           "id": "r3eptg2eWpU",
           "title": "Ruth 2:2 Latin Vulgate",
@@ -188,17 +203,17 @@
           "id": "QMh56oWQKco",
           "title": "Ruth 1:11 Latin Vulgate",
           "published": "2026-11-10T05:00:13+00:00"
-        },
-        {
-          "id": "_W0UkW6XjgA",
-          "title": "Ruth 1:10 Latin Vulgate",
-          "published": "2026-11-09T05:00:03+00:00"
         }
       ]
     },
     "UC5SB4egyj9-RNdjL-VxcDRw": {
       "name": "Daily Dose of Septuagint",
       "entries": [
+        {
+          "id": "OQY07dREEHY",
+          "title": "Genesis 17:1 Septuagint",
+          "published": "2026-11-30T05:00:08+00:00"
+        },
         {
           "id": "CDumI6XneJI",
           "title": "Complutensian Polyglot",
@@ -268,11 +283,6 @@
           "id": "Tn1mej2en5w",
           "title": "Genesis 15:19–21 Septuagint",
           "published": "2026-11-13T05:00:07+00:00"
-        },
-        {
-          "id": "bzdHqhdxAH4",
-          "title": "Genesis 15:18 Septuagint",
-          "published": "2026-11-12T05:00:20+00:00"
         }
       ]
     }
