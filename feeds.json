@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T11:42:14+00:00",
+  "updated": "2026-12-01T02:18:03+00:00",
   "feeds": {
     "UCRSbS2XhqOhnSUzWfGHUkLg": {
       "name": "Daily Dose of Greek",
@@ -60,69 +60,79 @@
       "name": "Daily Dose of Hebrew",
       "entries": [
         {
-          "id": "OJZWS_noi6A",
-          "title": "Nehemiah 6:19",
-          "published": "2026-11-30T05:00:22+00:00"
+          "id": "_hkdP7QGbcs",
+          "title": "Lecture 9a Verbal Terminology",
+          "published": "2026-11-30T15:37:22+00:00"
         },
         {
-          "id": "smA3k0oPTfQ",
-          "title": "Proverbs 4:12",
-          "published": "2026-11-28T05:00:26+00:00"
+          "id": "v7nVnvYK9XA",
+          "title": "Lecture 8b - Creating Nouns with Suffixes",
+          "published": "2026-11-30T15:31:17+00:00"
         },
         {
-          "id": "ZmsT_uv1rS4",
-          "title": "Nehemiah 6:18",
-          "published": "2026-11-27T05:00:30+00:00"
+          "id": "uspjynOVgwk",
+          "title": "Lecture 8a - Pronominal Suffix Boxes",
+          "published": "2026-11-30T15:31:13+00:00"
         },
         {
-          "id": "IiSJYi1dW9E",
-          "title": "Nehemiah 6:17",
-          "published": "2026-11-26T05:00:24+00:00"
+          "id": "RvGpTlsuz9Y",
+          "title": "Lecture 7c - Morphology of Segolate Nouns with Gutturals",
+          "published": "2026-11-30T15:31:09+00:00"
         },
         {
-          "id": "GG0iOM6Ofqk",
-          "title": "Nehemiah 6:16b",
-          "published": "2026-11-25T05:00:09+00:00"
+          "id": "mzR0nQS99-0",
+          "title": "Lecture 7b - Morphology of Plural Segolate Nouns",
+          "published": "2026-11-30T15:31:07+00:00"
         },
         {
-          "id": "4HoPajWI8-4",
-          "title": "Nehemiah 6:16a",
-          "published": "2026-11-24T05:00:01+00:00"
+          "id": "5mSOnvNDXK0",
+          "title": "Lecture 7a - Morphology of Singular Segolate Nouns",
+          "published": "2026-11-30T15:31:04+00:00"
         },
         {
-          "id": "J4yUpWXTyFE",
-          "title": "Nehemiah 6:15",
-          "published": "2026-11-23T05:00:06+00:00"
+          "id": "x9tCc5gMBNY",
+          "title": "Lecture 6e - Syntax of Adjectives",
+          "published": "2026-11-30T15:31:01+00:00"
         },
         {
-          "id": "u6g2478Q2z4",
-          "title": "Free Hebrew Learning App from Lingua Deo Gloria",
-          "published": "2026-11-21T05:00:02+00:00"
+          "id": "-lsKAS_Q_s8",
+          "title": "Lecture 6d - Steps to Create Feminine Hebrew Nouns and Adjectives",
+          "published": "2026-11-30T15:30:59+00:00"
         },
         {
-          "id": "kHKltvI8YzM",
-          "title": "Nehemiah 6:14",
-          "published": "2026-11-20T05:00:10+00:00"
+          "id": "gkr7r01Za3Y",
+          "title": "Lecture 6c - Steps to Create Hebrew Nouns and Adjectives",
+          "published": "2026-11-30T15:30:57+00:00"
         },
         {
-          "id": "n6lyR-pHa0I",
-          "title": "Nehemiah 6:13",
-          "published": "2026-11-19T05:00:17+00:00"
+          "id": "K4dFiZ1LBkA",
+          "title": "Lecture 6b - Rules of Hebrew Syllables",
+          "published": "2026-11-30T15:30:55+00:00"
         },
         {
-          "id": "Wkj-grGZiAY",
-          "title": "Nehemiah 6:12",
-          "published": "2026-11-18T05:00:20+00:00"
+          "id": "UAqOouU004Y",
+          "title": "Lecture 6a - Proto-Hebrew Rules",
+          "published": "2026-11-30T15:30:52+00:00"
         },
         {
-          "id": "UVvdQF1NVxw",
-          "title": "Nehemiah 6:11",
-          "published": "2026-11-17T05:00:29+00:00"
+          "id": "h3Izzo1m7d8",
+          "title": "Lecture 5g - Hebrew Word Order and Definite Direct Object Marker את",
+          "published": "2026-11-30T15:30:50+00:00"
         },
         {
-          "id": "1A7SWLDlcVc",
-          "title": "Nehemiah 6:10",
-          "published": "2026-11-16T05:00:12+00:00"
+          "id": "a1yuYCnVZyk",
+          "title": "Lecture 5e - Basic Verb Forms and Translation",
+          "published": "2026-11-30T15:30:48+00:00"
+        },
+        {
+          "id": "IittRuaw6SQ",
+          "title": "Lecture 5f - Standard vs Stative Verbs",
+          "published": "2026-11-30T15:30:44+00:00"
+        },
+        {
+          "id": "Ff9FqE8rTr8",
+          "title": "Lecture 5d - Noun and Adjective Endings",
+          "published": "2026-11-30T15:30:41+00:00"
         }
       ]
     },
