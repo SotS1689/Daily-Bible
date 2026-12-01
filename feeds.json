@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-01T02:18:03+00:00",
+  "updated": "2026-12-01T21:15:13+00:00",
   "feeds": {
     "UCRSbS2XhqOhnSUzWfGHUkLg": {
       "name": "Daily Dose of Greek",
       "entries": [
+        {
+          "id": "J-l9r-wHJI0",
+          "title": "Matthew 24:3",
+          "published": "2026-12-01T05:00:08+00:00"
+        },
         {
           "id": "YWU3HkCbg-w",
           "title": "Matthew 24:2",
@@ -48,17 +53,17 @@
           "id": "5nHg1TIxIzI",
           "title": "Matthew 23:35",
           "published": "2026-11-20T05:00:11+00:00"
-        },
-        {
-          "id": "8AShZ5v2v1o",
-          "title": "Matthew 23:34",
-          "published": "2026-11-19T05:00:17+00:00"
         }
       ]
     },
     "UC0fRqEfY1ZaiWiJWTj7HQng": {
       "name": "Daily Dose of Hebrew",
       "entries": [
+        {
+          "id": "-DRQFxouJak",
+          "title": "Nehemiah 7:1",
+          "published": "2026-12-01T05:00:25+00:00"
+        },
         {
           "id": "_hkdP7QGbcs",
           "title": "Lecture 9a Verbal Terminology",
@@ -128,17 +133,17 @@
           "id": "IittRuaw6SQ",
           "title": "Lecture 5f - Standard vs Stative Verbs",
           "published": "2026-11-30T15:30:44+00:00"
-        },
-        {
-          "id": "Ff9FqE8rTr8",
-          "title": "Lecture 5d - Noun and Adjective Endings",
-          "published": "2026-11-30T15:30:41+00:00"
         }
       ]
     },
     "UCMldVrQ8rKkWyevvQonijoA": {
       "name": "Daily Dose of Latin",
       "entries": [
+        {
+          "id": "d409HnrmdxU",
+          "title": "Ruth 2:4 Latin Vulgate",
+          "published": "2026-12-01T05:00:30+00:00"
+        },
         {
           "id": "ktKyomPv99g",
           "title": "Ruth 2:3 Latin Vulgate",
@@ -208,17 +213,17 @@
           "id": "3YDpRoOz52s",
           "title": "Ruth 1:12 Latin Vulgate",
           "published": "2026-11-11T05:00:06+00:00"
-        },
-        {
-          "id": "QMh56oWQKco",
-          "title": "Ruth 1:11 Latin Vulgate",
-          "published": "2026-11-10T05:00:13+00:00"
         }
       ]
     },
     "UC5SB4egyj9-RNdjL-VxcDRw": {
       "name": "Daily Dose of Septuagint",
       "entries": [
+        {
+          "id": "SfTwiqVcI0A",
+          "title": "Genesis 17:2–3a Septuagint",
+          "published": "2026-12-01T05:00:36+00:00"
+        },
         {
           "id": "OQY07dREEHY",
           "title": "Genesis 17:1 Septuagint",
@@ -288,11 +293,6 @@
           "id": "Wo7FQ0ScgKU",
           "title": "Genesis 16 Extended Cut Septuagint",
           "published": "2026-11-14T05:00:34+00:00"
-        },
-        {
-          "id": "Tn1mej2en5w",
-          "title": "Genesis 15:19–21 Septuagint",
-          "published": "2026-11-13T05:00:07+00:00"
         }
       ]
     }
