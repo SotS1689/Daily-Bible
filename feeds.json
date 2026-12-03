@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-02T16:51:27+00:00",
+  "updated": "2026-12-03T18:51:09+00:00",
   "feeds": {
     "UCRSbS2XhqOhnSUzWfGHUkLg": {
       "name": "Daily Dose of Greek",
       "entries": [
+        {
+          "id": "AR2Ai8xM2u4",
+          "title": "Matthew 24:5",
+          "published": "2026-12-03T05:00:08+00:00"
+        },
         {
           "id": "XbA5DEoqlH0",
           "title": "Matthew 24:4",
@@ -53,17 +58,17 @@
           "id": "Lbn-kMk7fDQ",
           "title": "Free Greek & Hebrew Learning App from Ligua Deo Gloria",
           "published": "2026-11-21T05:00:19+00:00"
-        },
-        {
-          "id": "5nHg1TIxIzI",
-          "title": "Matthew 23:35",
-          "published": "2026-11-20T05:00:11+00:00"
         }
       ]
     },
     "UC0fRqEfY1ZaiWiJWTj7HQng": {
       "name": "Daily Dose of Hebrew",
       "entries": [
+        {
+          "id": "wOwc5O7rBKY",
+          "title": "Nehemiah 7:3a",
+          "published": "2026-12-03T05:00:12+00:00"
+        },
         {
           "id": "8HcFHU_9NSQ",
           "title": "Nehemiah 7:2",
@@ -133,17 +138,17 @@
           "id": "h3Izzo1m7d8",
           "title": "Lecture 5g - Hebrew Word Order and Definite Direct Object Marker את",
           "published": "2026-11-30T15:30:50+00:00"
-        },
-        {
-          "id": "a1yuYCnVZyk",
-          "title": "Lecture 5e - Basic Verb Forms and Translation",
-          "published": "2026-11-30T15:30:48+00:00"
         }
       ]
     },
     "UCMldVrQ8rKkWyevvQonijoA": {
       "name": "Daily Dose of Latin",
       "entries": [
+        {
+          "id": "8tVrQX_9crA",
+          "title": "Ruth 2:6 Latin Vulgate",
+          "published": "2026-12-03T05:00:08+00:00"
+        },
         {
           "id": "Odb6v51OYBU",
           "title": "Ruth 2:5 Latin Vulgate",
@@ -213,17 +218,17 @@
           "id": "M4Cn2X3nTzs",
           "title": "Ruth 1:14 Latin Vulgate",
           "published": "2026-11-13T05:00:01+00:00"
-        },
-        {
-          "id": "2VedZxLC3sA",
-          "title": "Ruth 1:13 Latin Vulgate",
-          "published": "2026-11-12T05:00:16+00:00"
         }
       ]
     },
     "UC5SB4egyj9-RNdjL-VxcDRw": {
       "name": "Daily Dose of Septuagint",
       "entries": [
+        {
+          "id": "Npdi_qY9rvQ",
+          "title": "Genesis 17:5 Septuagint",
+          "published": "2026-12-03T05:00:31+00:00"
+        },
         {
           "id": "c5hSzVITLm0",
           "title": "Genesis 17:3b–4 Septuagint",
@@ -293,11 +298,6 @@
           "id": "GN-W_Wu7sak",
           "title": "Psalm 34(33):3–4 Septuagint",
           "published": "2026-11-17T05:00:25+00:00"
-        },
-        {
-          "id": "_1gXC1l8za0",
-          "title": "Psalm 34(33):1–2 Septuagint",
-          "published": "2026-11-16T05:00:05+00:00"
         }
       ]
     }
