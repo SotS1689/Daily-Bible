@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-03T18:51:09+00:00",
+  "updated": "2026-12-04T09:56:42+00:00",
   "feeds": {
     "UCRSbS2XhqOhnSUzWfGHUkLg": {
       "name": "Daily Dose of Greek",
       "entries": [
+        {
+          "id": "aoMgZVqhR20",
+          "title": "Matthew 24:6",
+          "published": "2026-12-04T05:00:03+00:00"
+        },
         {
           "id": "AR2Ai8xM2u4",
           "title": "Matthew 24:5",
@@ -64,6 +69,11 @@
     "UC0fRqEfY1ZaiWiJWTj7HQng": {
       "name": "Daily Dose of Hebrew",
       "entries": [
+        {
+          "id": "Twbdv2RYCbk",
+          "title": "Nehemiah 7:3b",
+          "published": "2026-12-04T05:00:28+00:00"
+        },
         {
           "id": "wOwc5O7rBKY",
           "title": "Nehemiah 7:3a",
@@ -133,17 +143,17 @@
           "id": "UAqOouU004Y",
           "title": "Lecture 6a - Proto-Hebrew Rules",
           "published": "2026-11-30T15:30:52+00:00"
-        },
-        {
-          "id": "h3Izzo1m7d8",
-          "title": "Lecture 5g - Hebrew Word Order and Definite Direct Object Marker את",
-          "published": "2026-11-30T15:30:50+00:00"
         }
       ]
     },
     "UCMldVrQ8rKkWyevvQonijoA": {
       "name": "Daily Dose of Latin",
       "entries": [
+        {
+          "id": "XbJ4BQfFrM0",
+          "title": "Ruth 2:7 Latin Vulgate",
+          "published": "2026-12-04T05:00:04+00:00"
+        },
         {
           "id": "8tVrQX_9crA",
           "title": "Ruth 2:6 Latin Vulgate",
@@ -213,17 +223,17 @@
           "id": "bLwYMQ8yHDE",
           "title": "Ruth 1:15 Latin Vulgate",
           "published": "2026-11-16T05:00:19+00:00"
-        },
-        {
-          "id": "M4Cn2X3nTzs",
-          "title": "Ruth 1:14 Latin Vulgate",
-          "published": "2026-11-13T05:00:01+00:00"
         }
       ]
     },
     "UC5SB4egyj9-RNdjL-VxcDRw": {
       "name": "Daily Dose of Septuagint",
       "entries": [
+        {
+          "id": "qoLOBKnUQUs",
+          "title": "Genesis 17:6 Septuagint",
+          "published": "2026-12-04T05:00:23+00:00"
+        },
         {
           "id": "Npdi_qY9rvQ",
           "title": "Genesis 17:5 Septuagint",
@@ -293,11 +303,6 @@
           "id": "KLtgocV0CqU",
           "title": "Psalm 34(33):5–6 Septuagint",
           "published": "2026-11-18T05:00:04+00:00"
-        },
-        {
-          "id": "GN-W_Wu7sak",
-          "title": "Psalm 34(33):3–4 Septuagint",
-          "published": "2026-11-17T05:00:25+00:00"
         }
       ]
     }
