@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-04T09:56:42+00:00",
+  "updated": "2026-12-05T10:48:29+00:00",
   "feeds": {
     "UCRSbS2XhqOhnSUzWfGHUkLg": {
       "name": "Daily Dose of Greek",
       "entries": [
+        {
+          "id": "lItPLJS3PMk",
+          "title": "1 Thessalonians 2:17–18",
+          "published": "2026-12-05T05:00:35+00:00"
+        },
         {
           "id": "aoMgZVqhR20",
           "title": "Matthew 24:6",
@@ -58,17 +63,17 @@
           "id": "RJ22O1q-_ck",
           "title": "Matthew 23:36",
           "published": "2026-11-23T05:00:08+00:00"
-        },
-        {
-          "id": "Lbn-kMk7fDQ",
-          "title": "Free Greek & Hebrew Learning App from Ligua Deo Gloria",
-          "published": "2026-11-21T05:00:19+00:00"
         }
       ]
     },
     "UC0fRqEfY1ZaiWiJWTj7HQng": {
       "name": "Daily Dose of Hebrew",
       "entries": [
+        {
+          "id": "Ct2Gp59tSe8",
+          "title": "Proverbs 4:13",
+          "published": "2026-12-05T05:00:27+00:00"
+        },
         {
           "id": "Twbdv2RYCbk",
           "title": "Nehemiah 7:3b",
@@ -138,11 +143,6 @@
           "id": "K4dFiZ1LBkA",
           "title": "Lecture 6b - Rules of Hebrew Syllables",
           "published": "2026-11-30T15:30:55+00:00"
-        },
-        {
-          "id": "UAqOouU004Y",
-          "title": "Lecture 6a - Proto-Hebrew Rules",
-          "published": "2026-11-30T15:30:52+00:00"
         }
       ]
     },
@@ -230,6 +230,11 @@
       "name": "Daily Dose of Septuagint",
       "entries": [
         {
+          "id": "AqiEIxD0oRk",
+          "title": "Reading minuscule from Rahlfs 15",
+          "published": "2026-12-05T05:00:06+00:00"
+        },
+        {
           "id": "qoLOBKnUQUs",
           "title": "Genesis 17:6 Septuagint",
           "published": "2026-12-04T05:00:23+00:00"
@@ -298,11 +303,6 @@
           "id": "pg92t48RirI",
           "title": "Psalm 34(33):7–8 Septuagint",
           "published": "2026-11-19T05:00:03+00:00"
-        },
-        {
-          "id": "KLtgocV0CqU",
-          "title": "Psalm 34(33):5–6 Septuagint",
-          "published": "2026-11-18T05:00:04+00:00"
         }
       ]
     }
