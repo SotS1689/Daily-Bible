@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-05T10:48:29+00:00",
+  "updated": "2026-12-07T11:39:40+00:00",
   "feeds": {
     "UCRSbS2XhqOhnSUzWfGHUkLg": {
       "name": "Daily Dose of Greek",
       "entries": [
+        {
+          "id": "zuLmFgRR_Ug",
+          "title": "Matthew 24:7",
+          "published": "2026-12-07T05:00:05+00:00"
+        },
         {
           "id": "lItPLJS3PMk",
           "title": "1 Thessalonians 2:17–18",
@@ -69,6 +74,11 @@
     "UC0fRqEfY1ZaiWiJWTj7HQng": {
       "name": "Daily Dose of Hebrew",
       "entries": [
+        {
+          "id": "Dbr2-FUDiiE",
+          "title": "Nehemiah 7:4",
+          "published": "2026-12-07T05:00:38+00:00"
+        },
         {
           "id": "Ct2Gp59tSe8",
           "title": "Proverbs 4:13",
@@ -138,17 +148,17 @@
           "id": "gkr7r01Za3Y",
           "title": "Lecture 6c - Steps to Create Hebrew Nouns and Adjectives",
           "published": "2026-11-30T15:30:57+00:00"
-        },
-        {
-          "id": "K4dFiZ1LBkA",
-          "title": "Lecture 6b - Rules of Hebrew Syllables",
-          "published": "2026-11-30T15:30:55+00:00"
         }
       ]
     },
     "UCMldVrQ8rKkWyevvQonijoA": {
       "name": "Daily Dose of Latin",
       "entries": [
+        {
+          "id": "U0d9Gq4fkns",
+          "title": "Ruth 2:8 Latin Vulgate",
+          "published": "2026-12-07T05:00:35+00:00"
+        },
         {
           "id": "XbJ4BQfFrM0",
           "title": "Ruth 2:7 Latin Vulgate",
@@ -218,17 +228,17 @@
           "id": "zAPq7E1kd6k",
           "title": "Ruth 1:16 Latin Vulgate",
           "published": "2026-11-17T05:00:39+00:00"
-        },
-        {
-          "id": "bLwYMQ8yHDE",
-          "title": "Ruth 1:15 Latin Vulgate",
-          "published": "2026-11-16T05:00:19+00:00"
         }
       ]
     },
     "UC5SB4egyj9-RNdjL-VxcDRw": {
       "name": "Daily Dose of Septuagint",
       "entries": [
+        {
+          "id": "gC4rehOaOFY",
+          "title": "Genesis 17:7 Septuagint",
+          "published": "2026-12-07T05:00:18+00:00"
+        },
         {
           "id": "AqiEIxD0oRk",
           "title": "Reading minuscule from Rahlfs 15",
@@ -298,11 +308,6 @@
           "id": "6MLfUeincLk",
           "title": "Psalm 34(33):9–10 Septuagint",
           "published": "2026-11-20T05:00:20+00:00"
-        },
-        {
-          "id": "pg92t48RirI",
-          "title": "Psalm 34(33):7–8 Septuagint",
-          "published": "2026-11-19T05:00:03+00:00"
         }
       ]
     }
