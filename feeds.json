@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-07T11:39:40+00:00",
+  "updated": "2026-12-08T13:19:17+00:00",
   "feeds": {
     "UCRSbS2XhqOhnSUzWfGHUkLg": {
       "name": "Daily Dose of Greek",
       "entries": [
+        {
+          "id": "o6VIy5S5BEw",
+          "title": "Matthew 24:8",
+          "published": "2026-12-08T05:00:17+00:00"
+        },
         {
           "id": "zuLmFgRR_Ug",
           "title": "Matthew 24:7",
@@ -75,6 +80,11 @@
       "name": "Daily Dose of Hebrew",
       "entries": [
         {
+          "id": "Cdn7LsHvoBk",
+          "title": "Nehemiah 7:5",
+          "published": "2026-12-08T05:00:34+00:00"
+        },
+        {
           "id": "Dbr2-FUDiiE",
           "title": "Nehemiah 7:4",
           "published": "2026-12-07T05:00:38+00:00"
@@ -143,17 +153,17 @@
           "id": "-lsKAS_Q_s8",
           "title": "Lecture 6d - Steps to Create Feminine Hebrew Nouns and Adjectives",
           "published": "2026-11-30T15:30:59+00:00"
-        },
-        {
-          "id": "gkr7r01Za3Y",
-          "title": "Lecture 6c - Steps to Create Hebrew Nouns and Adjectives",
-          "published": "2026-11-30T15:30:57+00:00"
         }
       ]
     },
     "UCMldVrQ8rKkWyevvQonijoA": {
       "name": "Daily Dose of Latin",
       "entries": [
+        {
+          "id": "LTKUv6CacZU",
+          "title": "Ruth 2:9 Latin Vulgate",
+          "published": "2026-12-08T05:00:12+00:00"
+        },
         {
           "id": "U0d9Gq4fkns",
           "title": "Ruth 2:8 Latin Vulgate",
@@ -223,17 +233,17 @@
           "id": "tDffK16bPQU",
           "title": "Ruth 1:17 Latin Vulgate",
           "published": "2026-11-18T05:00:19+00:00"
-        },
-        {
-          "id": "zAPq7E1kd6k",
-          "title": "Ruth 1:16 Latin Vulgate",
-          "published": "2026-11-17T05:00:39+00:00"
         }
       ]
     },
     "UC5SB4egyj9-RNdjL-VxcDRw": {
       "name": "Daily Dose of Septuagint",
       "entries": [
+        {
+          "id": "YnKqC7XFLPo",
+          "title": "Genesis 17:8 Septuagint",
+          "published": "2026-12-08T05:00:09+00:00"
+        },
         {
           "id": "gC4rehOaOFY",
           "title": "Genesis 17:7 Septuagint",
@@ -303,11 +313,6 @@
           "id": "Zrif0qZP7ps",
           "title": "Septuagint Discourse Analysis",
           "published": "2026-11-21T05:00:29+00:00"
-        },
-        {
-          "id": "6MLfUeincLk",
-          "title": "Psalm 34(33):9–10 Septuagint",
-          "published": "2026-11-20T05:00:20+00:00"
         }
       ]
     }
