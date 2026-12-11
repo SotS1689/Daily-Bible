@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-10T19:50:17+00:00",
+  "updated": "2026-12-11T10:19:16+00:00",
   "feeds": {
     "UCRSbS2XhqOhnSUzWfGHUkLg": {
       "name": "Daily Dose of Greek",
       "entries": [
+        {
+          "id": "oKbUquRV2F0",
+          "title": "Matthew 24:11",
+          "published": "2026-12-11T05:00:16+00:00"
+        },
         {
           "id": "NO8pWxcLQbA",
           "title": "Matthew 24:10",
@@ -73,17 +78,17 @@
           "id": "Uc_yWmyQy2I",
           "title": "Matthew 23:38",
           "published": "2026-11-25T05:00:30+00:00"
-        },
-        {
-          "id": "bzRQp3yLSog",
-          "title": "Matthew 23:37",
-          "published": "2026-11-24T05:00:32+00:00"
         }
       ]
     },
     "UC0fRqEfY1ZaiWiJWTj7HQng": {
       "name": "Daily Dose of Hebrew",
       "entries": [
+        {
+          "id": "Q_yzHbkEFwk",
+          "title": "Nehemiah 7:8–10",
+          "published": "2026-12-11T05:00:00+00:00"
+        },
         {
           "id": "cRj9zhLZ3lY",
           "title": "Nehemiah 7:7",
@@ -153,17 +158,17 @@
           "id": "mzR0nQS99-0",
           "title": "Lecture 7b - Morphology of Plural Segolate Nouns",
           "published": "2026-11-30T15:31:07+00:00"
-        },
-        {
-          "id": "5mSOnvNDXK0",
-          "title": "Lecture 7a - Morphology of Singular Segolate Nouns",
-          "published": "2026-11-30T15:31:04+00:00"
         }
       ]
     },
     "UCMldVrQ8rKkWyevvQonijoA": {
       "name": "Daily Dose of Latin",
       "entries": [
+        {
+          "id": "cnz6wv0HVao",
+          "title": "Ruth 2:11 Latin Vulgate",
+          "published": "2026-12-11T05:00:13+00:00"
+        },
         {
           "id": "BmD5-ClJ3mw",
           "title": "Ruth 2:10 Latin Vulgate",
@@ -233,17 +238,17 @@
           "id": "EPbX7f-7Egw",
           "title": "Ruth 1:19 Latin Vulgate",
           "published": "2026-11-20T05:00:09+00:00"
-        },
-        {
-          "id": "m9fsgC8YsfY",
-          "title": "Ruth 1:18 Latin Vulgate",
-          "published": "2026-11-19T05:00:09+00:00"
         }
       ]
     },
     "UC5SB4egyj9-RNdjL-VxcDRw": {
       "name": "Daily Dose of Septuagint",
       "entries": [
+        {
+          "id": "gWjykSKXGxA",
+          "title": "Genesis 17:11 Septuagint",
+          "published": "2026-12-11T05:00:19+00:00"
+        },
         {
           "id": "5d2YaUZSfEQ",
           "title": "Genesis 17:10 Septuagint",
@@ -313,11 +318,6 @@
           "id": "fDs2BiY6H8U",
           "title": "Psalm 34(33):15–16 Septuagint",
           "published": "2026-11-25T05:00:07+00:00"
-        },
-        {
-          "id": "gny1YyXC7rg",
-          "title": "Psalm 34(33):13–14 Septuagint",
-          "published": "2026-11-24T05:00:23+00:00"
         }
       ]
     }
