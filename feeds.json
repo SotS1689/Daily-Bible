@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-14T15:43:57+00:00",
+  "updated": "2026-12-15T12:43:54+00:00",
   "feeds": {
     "UCRSbS2XhqOhnSUzWfGHUkLg": {
       "name": "Daily Dose of Greek",
       "entries": [
+        {
+          "id": "KbLazwkdrk4",
+          "title": "Matthew 24:13",
+          "published": "2026-12-15T05:00:26+00:00"
+        },
         {
           "id": "4JrE9S0LPsQ",
           "title": "Matthew 24:12",
@@ -73,17 +78,17 @@
           "id": "o_N5YLgkXF4",
           "title": "Greek and Hebrew for Life Conference, June 2027, Orlando, Florida",
           "published": "2026-11-28T05:00:37+00:00"
-        },
-        {
-          "id": "lL61APklutU",
-          "title": "Matthew 24:1",
-          "published": "2026-11-27T05:00:17+00:00"
         }
       ]
     },
     "UC0fRqEfY1ZaiWiJWTj7HQng": {
       "name": "Daily Dose of Hebrew",
       "entries": [
+        {
+          "id": "T5cMWFn6Srs",
+          "title": "Nehemiah 7:12–14",
+          "published": "2026-12-15T05:00:13+00:00"
+        },
         {
           "id": "B4GwSuKESYU",
           "title": "Nehemiah 7:11",
@@ -153,17 +158,17 @@
           "id": "v7nVnvYK9XA",
           "title": "Lecture 8b - Creating Nouns with Suffixes",
           "published": "2026-11-30T15:31:17+00:00"
-        },
-        {
-          "id": "uspjynOVgwk",
-          "title": "Lecture 8a - Pronominal Suffix Boxes",
-          "published": "2026-11-30T15:31:13+00:00"
         }
       ]
     },
     "UCMldVrQ8rKkWyevvQonijoA": {
       "name": "Daily Dose of Latin",
       "entries": [
+        {
+          "id": "kMLt4uGv0Vk",
+          "title": "Ruth 2:13 Latin Vulgate",
+          "published": "2026-12-15T05:00:07+00:00"
+        },
         {
           "id": "wXstireHZ5Q",
           "title": "Ruth 2:12 Latin Vulgate",
@@ -233,17 +238,17 @@
           "id": "OLSF6ROAf38",
           "title": "Ruth 1:21 Latin Vulgate",
           "published": "2026-11-24T05:00:11+00:00"
-        },
-        {
-          "id": "5vxNjTNGwp4",
-          "title": "Ruth 1:20 Latin Vulgate",
-          "published": "2026-11-23T05:00:18+00:00"
         }
       ]
     },
     "UC5SB4egyj9-RNdjL-VxcDRw": {
       "name": "Daily Dose of Septuagint",
       "entries": [
+        {
+          "id": "T0qUjvrlEj0",
+          "title": "Genesis 17:13 Septuagint",
+          "published": "2026-12-15T05:00:08+00:00"
+        },
         {
           "id": "Jx2gkmlhux8",
           "title": "Genesis 17:12 Septuagint",
@@ -313,11 +318,6 @@
           "id": "CDumI6XneJI",
           "title": "Complutensian Polyglot",
           "published": "2026-11-28T05:00:37+00:00"
-        },
-        {
-          "id": "cZmUJvkHKKE",
-          "title": "Psalm 34(33):19–20 Septuagint",
-          "published": "2026-11-27T05:00:21+00:00"
         }
       ]
     }
