@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-16T18:00:09+00:00",
+  "updated": "2026-12-17T05:58:06+00:00",
   "feeds": {
     "UCRSbS2XhqOhnSUzWfGHUkLg": {
       "name": "Daily Dose of Greek",
       "entries": [
+        {
+          "id": "SOs6WiYBYQ4",
+          "title": "Matthew 24:15",
+          "published": "2026-12-17T05:00:25+00:00"
+        },
         {
           "id": "gvycHsUTZ1o",
           "title": "Matthew 24:14",
@@ -73,11 +78,6 @@
           "id": "J-l9r-wHJI0",
           "title": "Matthew 24:3",
           "published": "2026-12-01T05:00:08+00:00"
-        },
-        {
-          "id": "YWU3HkCbg-w",
-          "title": "Matthew 24:2",
-          "published": "2026-11-30T05:00:12+00:00"
         }
       ]
     },
