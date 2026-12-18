@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-17T13:14:33+00:00",
+  "updated": "2026-12-18T09:43:03+00:00",
   "feeds": {
     "UCRSbS2XhqOhnSUzWfGHUkLg": {
       "name": "Daily Dose of Greek",
       "entries": [
+        {
+          "id": "XX0jldEU92c",
+          "title": "Matthew 24:16",
+          "published": "2026-12-18T05:00:20+00:00"
+        },
         {
           "id": "SOs6WiYBYQ4",
           "title": "Matthew 24:15",
@@ -73,17 +78,17 @@
           "id": "XbA5DEoqlH0",
           "title": "Matthew 24:4",
           "published": "2026-12-02T05:00:27+00:00"
-        },
-        {
-          "id": "J-l9r-wHJI0",
-          "title": "Matthew 24:3",
-          "published": "2026-12-01T05:00:08+00:00"
         }
       ]
     },
     "UC0fRqEfY1ZaiWiJWTj7HQng": {
       "name": "Daily Dose of Hebrew",
       "entries": [
+        {
+          "id": "bydA_DGbEKM",
+          "title": "Nehemiah 7:23–26",
+          "published": "2026-12-18T05:00:36+00:00"
+        },
         {
           "id": "JkuWiMHD4EY",
           "title": "Nehemiah 7:19–22",
@@ -153,17 +158,17 @@
           "id": "8HcFHU_9NSQ",
           "title": "Nehemiah 7:2",
           "published": "2026-12-02T05:00:14+00:00"
-        },
-        {
-          "id": "-DRQFxouJak",
-          "title": "Nehemiah 7:1",
-          "published": "2026-12-01T05:00:25+00:00"
         }
       ]
     },
     "UCMldVrQ8rKkWyevvQonijoA": {
       "name": "Daily Dose of Latin",
       "entries": [
+        {
+          "id": "Ejl3t9xyHYM",
+          "title": "Ruth 2:16 Latin Vulgate",
+          "published": "2026-12-18T05:00:25+00:00"
+        },
         {
           "id": "SEl8h76Mhss",
           "title": "Ruth 2:15 Latin Vulgate",
@@ -233,17 +238,17 @@
           "id": "r3eptg2eWpU",
           "title": "Ruth 2:2 Latin Vulgate",
           "published": "2026-11-27T05:00:31+00:00"
-        },
-        {
-          "id": "jLDXkqUzk9c",
-          "title": "Ruth 2:1 Latin Vulgate",
-          "published": "2026-11-26T05:00:15+00:00"
         }
       ]
     },
     "UC5SB4egyj9-RNdjL-VxcDRw": {
       "name": "Daily Dose of Septuagint",
       "entries": [
+        {
+          "id": "5qNJM8S_Qc8",
+          "title": "Genesis 17:16 Septuagint",
+          "published": "2026-12-18T05:00:13+00:00"
+        },
         {
           "id": "juY4ksZov0k",
           "title": "Genesis 17:15 Septuagint",
@@ -313,11 +318,6 @@
           "id": "c5hSzVITLm0",
           "title": "Genesis 17:3b–4 Septuagint",
           "published": "2026-12-02T05:00:36+00:00"
-        },
-        {
-          "id": "SfTwiqVcI0A",
-          "title": "Genesis 17:2–3a Septuagint",
-          "published": "2026-12-01T05:00:36+00:00"
         }
       ]
     }
