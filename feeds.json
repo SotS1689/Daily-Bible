@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-18T09:43:03+00:00",
+  "updated": "2026-12-19T13:16:51+00:00",
   "feeds": {
     "UCRSbS2XhqOhnSUzWfGHUkLg": {
       "name": "Daily Dose of Greek",
       "entries": [
+        {
+          "id": "2lbjauUHe8w",
+          "title": "Matthew 24:17",
+          "published": "2026-12-19T05:00:26+00:00"
+        },
         {
           "id": "XX0jldEU92c",
           "title": "Matthew 24:16",
@@ -73,17 +78,17 @@
           "id": "AR2Ai8xM2u4",
           "title": "Matthew 24:5",
           "published": "2026-12-03T05:00:08+00:00"
-        },
-        {
-          "id": "XbA5DEoqlH0",
-          "title": "Matthew 24:4",
-          "published": "2026-12-02T05:00:27+00:00"
         }
       ]
     },
     "UC0fRqEfY1ZaiWiJWTj7HQng": {
       "name": "Daily Dose of Hebrew",
       "entries": [
+        {
+          "id": "2alcvkM8x3o",
+          "title": "Lessons from the Land of the Bible: Free JUC Online Seminar",
+          "published": "2026-12-19T05:00:28+00:00"
+        },
         {
           "id": "bydA_DGbEKM",
           "title": "Nehemiah 7:23–26",
@@ -153,11 +158,6 @@
           "id": "wOwc5O7rBKY",
           "title": "Nehemiah 7:3a",
           "published": "2026-12-03T05:00:12+00:00"
-        },
-        {
-          "id": "8HcFHU_9NSQ",
-          "title": "Nehemiah 7:2",
-          "published": "2026-12-02T05:00:14+00:00"
         }
       ]
     },
@@ -245,6 +245,11 @@
       "name": "Daily Dose of Septuagint",
       "entries": [
         {
+          "id": "9cdqV9Aq10g",
+          "title": "Isaiah 9:6 — Unto Us a Child Is Born Septuagint",
+          "published": "2026-12-19T05:00:13+00:00"
+        },
+        {
           "id": "5qNJM8S_Qc8",
           "title": "Genesis 17:16 Septuagint",
           "published": "2026-12-18T05:00:13+00:00"
@@ -313,11 +318,6 @@
           "id": "Npdi_qY9rvQ",
           "title": "Genesis 17:5 Septuagint",
           "published": "2026-12-03T05:00:31+00:00"
-        },
-        {
-          "id": "c5hSzVITLm0",
-          "title": "Genesis 17:3b–4 Septuagint",
-          "published": "2026-12-02T05:00:36+00:00"
         }
       ]
     }
