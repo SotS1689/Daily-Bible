@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-19T13:16:51+00:00",
+  "updated": "2026-12-21T09:00:03+00:00",
   "feeds": {
     "UCRSbS2XhqOhnSUzWfGHUkLg": {
       "name": "Daily Dose of Greek",
       "entries": [
+        {
+          "id": "8SQaxZPFFR0",
+          "title": "Matthew 24:18",
+          "published": "2026-12-21T05:00:38+00:00"
+        },
         {
           "id": "2lbjauUHe8w",
           "title": "Matthew 24:17",
@@ -73,17 +78,17 @@
           "id": "aoMgZVqhR20",
           "title": "Matthew 24:6",
           "published": "2026-12-04T05:00:03+00:00"
-        },
-        {
-          "id": "AR2Ai8xM2u4",
-          "title": "Matthew 24:5",
-          "published": "2026-12-03T05:00:08+00:00"
         }
       ]
     },
     "UC0fRqEfY1ZaiWiJWTj7HQng": {
       "name": "Daily Dose of Hebrew",
       "entries": [
+        {
+          "id": "uj5_NbF0FnM",
+          "title": "Nehemiah 7:27–29",
+          "published": "2026-12-21T05:00:32+00:00"
+        },
         {
           "id": "2alcvkM8x3o",
           "title": "Lessons from the Land of the Bible: Free JUC Online Seminar",
@@ -153,17 +158,17 @@
           "id": "Twbdv2RYCbk",
           "title": "Nehemiah 7:3b",
           "published": "2026-12-04T05:00:28+00:00"
-        },
-        {
-          "id": "wOwc5O7rBKY",
-          "title": "Nehemiah 7:3a",
-          "published": "2026-12-03T05:00:12+00:00"
         }
       ]
     },
     "UCMldVrQ8rKkWyevvQonijoA": {
       "name": "Daily Dose of Latin",
       "entries": [
+        {
+          "id": "_XRj7ydgDRQ",
+          "title": "Ruth 2:17 Latin Vulgate",
+          "published": "2026-12-21T05:00:27+00:00"
+        },
         {
           "id": "Ejl3t9xyHYM",
           "title": "Ruth 2:16 Latin Vulgate",
@@ -233,17 +238,17 @@
           "id": "ktKyomPv99g",
           "title": "Ruth 2:3 Latin Vulgate",
           "published": "2026-11-30T05:00:04+00:00"
-        },
-        {
-          "id": "r3eptg2eWpU",
-          "title": "Ruth 2:2 Latin Vulgate",
-          "published": "2026-11-27T05:00:31+00:00"
         }
       ]
     },
     "UC5SB4egyj9-RNdjL-VxcDRw": {
       "name": "Daily Dose of Septuagint",
       "entries": [
+        {
+          "id": "gurnq9-hLhg",
+          "title": "Psalm 40(39):1 Septuagint",
+          "published": "2026-12-21T05:00:20+00:00"
+        },
         {
           "id": "9cdqV9Aq10g",
           "title": "Isaiah 9:6 — Unto Us a Child Is Born Septuagint",
@@ -313,11 +318,6 @@
           "id": "qoLOBKnUQUs",
           "title": "Genesis 17:6 Septuagint",
           "published": "2026-12-04T05:00:23+00:00"
-        },
-        {
-          "id": "Npdi_qY9rvQ",
-          "title": "Genesis 17:5 Septuagint",
-          "published": "2026-12-03T05:00:31+00:00"
         }
       ]
     }
