@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-23T10:12:59+00:00",
+  "updated": "2026-12-24T11:34:25+00:00",
   "feeds": {
     "UCRSbS2XhqOhnSUzWfGHUkLg": {
       "name": "Daily Dose of Greek",
       "entries": [
+        {
+          "id": "3gUwgqhhdlI",
+          "title": "Matthew 24:21",
+          "published": "2026-12-24T05:00:08+00:00"
+        },
         {
           "id": "t_Ci0HtC0iQ",
           "title": "Matthew 24:20",
@@ -73,17 +78,17 @@
           "id": "o6VIy5S5BEw",
           "title": "Matthew 24:8",
           "published": "2026-12-08T05:00:17+00:00"
-        },
-        {
-          "id": "zuLmFgRR_Ug",
-          "title": "Matthew 24:7",
-          "published": "2026-12-07T05:00:05+00:00"
         }
       ]
     },
     "UC0fRqEfY1ZaiWiJWTj7HQng": {
       "name": "Daily Dose of Hebrew",
       "entries": [
+        {
+          "id": "2DHxrO82ths",
+          "title": "Nehemiah 7:36–38",
+          "published": "2026-12-24T05:00:25+00:00"
+        },
         {
           "id": "rPlfJ5StM0U",
           "title": "Nehemiah 7:33–35",
@@ -153,17 +158,17 @@
           "id": "Cdn7LsHvoBk",
           "title": "Nehemiah 7:5",
           "published": "2026-12-08T05:00:34+00:00"
-        },
-        {
-          "id": "Dbr2-FUDiiE",
-          "title": "Nehemiah 7:4",
-          "published": "2026-12-07T05:00:38+00:00"
         }
       ]
     },
     "UCMldVrQ8rKkWyevvQonijoA": {
       "name": "Daily Dose of Latin",
       "entries": [
+        {
+          "id": "QHefUeHtrCA",
+          "title": "Ruth 2:20 Latin Vulgate",
+          "published": "2026-12-24T05:00:21+00:00"
+        },
         {
           "id": "mJpA2ZRB-Mg",
           "title": "Ruth 2:19 Latin Vulgate",
@@ -233,17 +238,17 @@
           "id": "8tVrQX_9crA",
           "title": "Ruth 2:6 Latin Vulgate",
           "published": "2026-12-03T05:00:08+00:00"
-        },
-        {
-          "id": "Odb6v51OYBU",
-          "title": "Ruth 2:5 Latin Vulgate",
-          "published": "2026-12-02T05:00:20+00:00"
         }
       ]
     },
     "UC5SB4egyj9-RNdjL-VxcDRw": {
       "name": "Daily Dose of Septuagint",
       "entries": [
+        {
+          "id": "9axOFUxFq_A",
+          "title": "Psalm 40(39):8–9 Septuagint",
+          "published": "2026-12-24T05:00:05+00:00"
+        },
         {
           "id": "MAptW8MGUw4",
           "title": "Psalm 40(39):7 Septuagint",
@@ -313,11 +318,6 @@
           "id": "YnKqC7XFLPo",
           "title": "Genesis 17:8 Septuagint",
           "published": "2026-12-08T05:00:09+00:00"
-        },
-        {
-          "id": "gC4rehOaOFY",
-          "title": "Genesis 17:7 Septuagint",
-          "published": "2026-12-07T05:00:18+00:00"
         }
       ]
     }
