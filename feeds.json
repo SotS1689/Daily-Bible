@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T11:34:25+00:00",
+  "updated": "2026-12-25T06:11:47+00:00",
   "feeds": {
     "UCRSbS2XhqOhnSUzWfGHUkLg": {
       "name": "Daily Dose of Greek",
@@ -85,6 +85,11 @@
       "name": "Daily Dose of Hebrew",
       "entries": [
         {
+          "id": "lMu9kH45TEw",
+          "title": "Isaiah 9:1 — A Great Light at Christmas",
+          "published": "2026-12-25T05:00:18+00:00"
+        },
+        {
           "id": "2DHxrO82ths",
           "title": "Nehemiah 7:36–38",
           "published": "2026-12-24T05:00:25+00:00"
@@ -153,11 +158,6 @@
           "id": "gQhbsBS6fLY",
           "title": "Nehemiah 7:6",
           "published": "2026-12-09T05:00:35+00:00"
-        },
-        {
-          "id": "Cdn7LsHvoBk",
-          "title": "Nehemiah 7:5",
-          "published": "2026-12-08T05:00:34+00:00"
         }
       ]
     },
