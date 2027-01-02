@@ -1,9 +1,14 @@
 {
-  "updated": "2027-01-01T08:27:33+00:00",
+  "updated": "2027-01-02T14:35:38+00:00",
   "feeds": {
     "UCRSbS2XhqOhnSUzWfGHUkLg": {
       "name": "Daily Dose of Greek",
       "entries": [
+        {
+          "id": "s2fDzmeGJw4",
+          "title": "Justification by Faith with Dr. Brian Vickers",
+          "published": "2027-01-02T05:01:17+00:00"
+        },
         {
           "id": "qdw-vAdoYGY",
           "title": "Matthew 24:26",
@@ -73,17 +78,17 @@
           "id": "SOs6WiYBYQ4",
           "title": "Matthew 24:15",
           "published": "2026-12-17T05:00:25+00:00"
-        },
-        {
-          "id": "gvycHsUTZ1o",
-          "title": "Matthew 24:14",
-          "published": "2026-12-16T05:00:40+00:00"
         }
       ]
     },
     "UC0fRqEfY1ZaiWiJWTj7HQng": {
       "name": "Daily Dose of Hebrew",
       "entries": [
+        {
+          "id": "QWN-kLw8-9o",
+          "title": "Proverbs 14:23 — Keep Reading Hebrew in the New Year",
+          "published": "2027-01-01T20:41:13+00:00"
+        },
         {
           "id": "J97lPSywlV0",
           "title": "Nehemiah 7:62",
@@ -153,11 +158,6 @@
           "id": "JkuWiMHD4EY",
           "title": "Nehemiah 7:19–22",
           "published": "2026-12-17T05:00:28+00:00"
-        },
-        {
-          "id": "_krnGdLe9V8",
-          "title": "Nehemiah 7:15–18",
-          "published": "2026-12-16T05:00:29+00:00"
         }
       ]
     },
@@ -245,6 +245,11 @@
       "name": "Daily Dose of Septuagint",
       "entries": [
         {
+          "id": "u2rILMreU00",
+          "title": "Greek Pottery Fragment of Judith Septuagint",
+          "published": "2027-01-02T05:00:34+00:00"
+        },
+        {
           "id": "xrpuB4tGtQA",
           "title": "Genesis 17:23 Septuagint",
           "published": "2027-01-01T05:00:35+00:00"
@@ -313,11 +318,6 @@
           "id": "juY4ksZov0k",
           "title": "Genesis 17:15 Septuagint",
           "published": "2026-12-17T05:00:00+00:00"
-        },
-        {
-          "id": "meHT9zL4TW8",
-          "title": "Genesis 17:14 Septuagint",
-          "published": "2026-12-16T05:00:01+00:00"
         }
       ]
     }
